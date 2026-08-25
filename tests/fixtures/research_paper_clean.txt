@@ -1,0 +1,11 @@
+Abstract
+This fictional study tests deterministic sectioning.
+
+Methods
+We used a synthetic dataset.
+
+Results
+The method achieved a fictional score.
+
+Conclusion
+In conclusion, the method was useful.

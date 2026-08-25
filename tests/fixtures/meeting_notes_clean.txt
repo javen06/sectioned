@@ -1,0 +1,8 @@
+Agenda
+- Review launch readiness
+
+Decisions
+- Approved the fictional launch
+
+Action Items
+- Complete documentation

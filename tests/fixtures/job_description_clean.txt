@@ -1,0 +1,18 @@
+Title: Platform Engineer
+Location: Singapore
+Employment Type: Full-time
+
+About the Role
+Join a fictional team building reliable internal tools.
+
+Responsibilities
+- Build Python services
+- Maintain deployment pipelines
+
+Requirements
+- Experience with Python
+- Knowledge of SQL
+
+Benefits
+- Medical insurance
+- Flexible leave

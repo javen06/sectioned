@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+.DS_Store
+
+# Local test outputs
+my_test.txt
+my_test_clean.md
+parsed_jobs.csv
+jd_clean.md
+
+# Local test outputs
+my_test.txt
+my_test_clean.md
+parsed_jobs.csv
+jd_clean.md

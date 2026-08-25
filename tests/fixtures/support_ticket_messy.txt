@@ -1,0 +1,1 @@
+Problem: The fictional settings page fails after saving. Steps to Reproduce: Open the dashboard. Navigate to Settings. Click Save. Expected Result: The updated theme should appear. Actual Behaviour: The page shows an error message. Environment: Browser version 100 on ExampleOS 4. Resolution: Refresh before saving as a temporary workaround.
